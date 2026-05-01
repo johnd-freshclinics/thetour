@@ -96,9 +96,10 @@ email us.
 You can ask us to:
 - Show you all the data we hold about you
 - Correct anything that's wrong
-- Delete your account and your data
+- **[Delete your account and your data](delete-account)** — see
+  the dedicated page for what gets removed and how long it takes
 
-Email **jddelaney@hotmail.com** with your request. We aim to respond
+Email **jddelaney@hotmail.com** with any request. We aim to respond
 within seven days.
 
 ## 7. Children
